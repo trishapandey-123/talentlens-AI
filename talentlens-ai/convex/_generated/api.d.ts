@@ -8,8 +8,7 @@
  * @module
  */
 
-import type * as interviews from "../interviews.js";
-import type * as jobs from "../jobs.js";
+import type * as recruiter from "../recruiter.js";
 import type * as screening from "../screening.js";
 
 import type {
@@ -19,8 +18,7 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
-  interviews: typeof interviews;
-  jobs: typeof jobs;
+  recruiter: typeof recruiter;
   screening: typeof screening;
 }>;
 
