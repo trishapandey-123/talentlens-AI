@@ -221,7 +221,330 @@
           </div>
         </div>
       </section>
+<div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10 text-slate-900">
+  <!-- 1. Recruiter Analytics Section -->
+  <section aria-labelledby="recruiter-analytics-heading" class="space-y-4">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
+      <div>
+        <h2 id="recruiter-analytics-heading" class="text-xl font-semibold tracking-tight text-slate-900">
+          Recruiter Overview
+        </h2>
+        <p class="text-sm text-slate-500">
+          Hiring pipeline performance and ATS screening metrics across all postings.
+        </p>
+      </div>
+      <span class="text-xs font-medium text-slate-500 whitespace-nowrap">
+        Updated today
+      </span>
+    </div>
 
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 bg-white border border-slate-200 rounded-xl divide-y sm:divide-y-0 sm:divide-x divide-slate-200 overflow-hidden">
+      <!-- Total Applicants -->
+      <div class="p-6 space-y-2">
+        <p class="text-sm font-medium text-slate-500">Total Applicants</p>
+        <p class="text-3xl font-semibold tracking-tight text-slate-900 tabular-nums" data-stat="total-applicants">
+          1,284
+        </p>
+        <p class="text-xs text-slate-500 tabular-nums">
+          <span class="font-medium text-emerald-700">+14.2%</span> vs. prior 30 days
+        </p>
+      </div>
+
+      <!-- Active Jobs -->
+      <div class="p-6 space-y-2">
+        <p class="text-sm font-medium text-slate-500">Active Jobs</p>
+        <p class="text-3xl font-semibold tracking-tight text-slate-900 tabular-nums" data-stat="active-jobs">
+          8
+        </p>
+        <p class="text-xs text-slate-500">
+          Currently accepting resumes
+        </p>
+      </div>
+
+      <!-- Closed Jobs -->
+      <div class="p-6 space-y-2">
+        <p class="text-sm font-medium text-slate-500">Closed Jobs</p>
+        <p class="text-3xl font-semibold tracking-tight text-slate-900 tabular-nums" data-stat="closed-jobs">
+          14
+        </p>
+        <p class="text-xs text-slate-500">
+          Positions filled or paused
+        </p>
+      </div>
+
+      <!-- Average ATS Score -->
+      <div class="p-6 space-y-2">
+        <p class="text-sm font-medium text-slate-500">Average ATS Score</p>
+        <p class="text-3xl font-semibold tracking-tight text-slate-900 tabular-nums" data-stat="average-ats-score">
+          78.4%
+        </p>
+        <p class="text-xs text-slate-500 tabular-nums">
+          Mean match across screened resumes
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Active Job Postings Management -->
+  <section aria-labelledby="job-postings-heading" class="space-y-4">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
+      <div>
+        <h2 id="job-postings-heading" class="text-xl font-semibold tracking-tight text-slate-900">
+          Job Postings Management
+        </h2>
+        <p class="text-sm text-slate-500">
+          Review applicant volume and toggle posting visibility between open and closed.
+        </p>
+      </div>
+      <div class="text-xs text-slate-500 tabular-nums whitespace-nowrap">
+        5 recent postings shown
+      </div>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-slate-200 bg-slate-50/75 text-xs font-medium text-slate-500">
+              <th scope="col" class="py-3.5 px-6">Job Title</th>
+              <th scope="col" class="py-3.5 px-6 text-right">Applicants</th>
+              <th scope="col" class="py-3.5 px-6">Status</th>
+              <th scope="col" class="py-3.5 px-6 text-right">Toggle Status</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-sm">
+            <tr class="hover:bg-slate-50/75 transition-colors" data-job-row="job-1">
+              <td class="py-4 px-6">
+                <div class="font-medium text-slate-900">Senior Frontend Engineer</div>
+                <div class="text-xs text-slate-500 mt-0.5 flex items-center gap-2">
+                  <span>Engineering</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">$120,000 – $150,000</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">Due Dec 20, 2026</span>
+                </div>
+              </td>
+              <td class="py-4 px-6 text-right font-medium text-slate-900 tabular-nums">
+                142
+              </td>
+              <td class="py-4 px-6">
+                <span class="font-medium text-emerald-700" data-status-label="job-1">Open</span>
+              </td>
+              <td class="py-4 px-6 text-right">
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Toggle status for Senior Frontend Engineer"
+                  data-job-id="job-1"
+                  data-status="open"
+                  class="inline-flex items-center gap-2.5 px-3 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                >
+                  <span class="relative inline-flex h-4 w-7 shrink-0 items-center rounded-full bg-indigo-600 transition-colors" aria-hidden="true">
+                    <span class="inline-block h-3 w-3 translate-x-3.5 rounded-full bg-white transition-transform"></span>
+                  </span>
+                  <span>Close Job</span>
+                </button>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-slate-50/75 transition-colors" data-job-row="job-2">
+              <td class="py-4 px-6">
+                <div class="font-medium text-slate-900">Machine Learning Engineer</div>
+                <div class="text-xs text-slate-500 mt-0.5 flex items-center gap-2">
+                  <span>AI &amp; Data</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">$135,000 – $165,000</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">Due Dec 28, 2026</span>
+                </div>
+              </td>
+              <td class="py-4 px-6 text-right font-medium text-slate-900 tabular-nums">
+                218
+              </td>
+              <td class="py-4 px-6">
+                <span class="font-medium text-emerald-700" data-status-label="job-2">Open</span>
+              </td>
+              <td class="py-4 px-6 text-right">
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Toggle status for Machine Learning Engineer"
+                  data-job-id="job-2"
+                  data-status="open"
+                  class="inline-flex items-center gap-2.5 px-3 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                >
+                  <span class="relative inline-flex h-4 w-7 shrink-0 items-center rounded-full bg-indigo-600 transition-colors" aria-hidden="true">
+                    <span class="inline-block h-3 w-3 translate-x-3.5 rounded-full bg-white transition-transform"></span>
+                  </span>
+                  <span>Close Job</span>
+                </button>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-slate-50/75 transition-colors" data-job-row="job-3">
+              <td class="py-4 px-6">
+                <div class="font-medium text-slate-900">Product Designer</div>
+                <div class="text-xs text-slate-500 mt-0.5 flex items-center gap-2">
+                  <span>Design</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">$105,000 – $130,000</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">Due Jan 05, 2027</span>
+                </div>
+              </td>
+              <td class="py-4 px-6 text-right font-medium text-slate-900 tabular-nums">
+                94
+              </td>
+              <td class="py-4 px-6">
+                <span class="font-medium text-emerald-700" data-status-label="job-3">Open</span>
+              </td>
+              <td class="py-4 px-6 text-right">
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Toggle status for Product Designer"
+                  data-job-id="job-3"
+                  data-status="open"
+                  class="inline-flex items-center gap-2.5 px-3 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                >
+                  <span class="relative inline-flex h-4 w-7 shrink-0 items-center rounded-full bg-indigo-600 transition-colors" aria-hidden="true">
+                    <span class="inline-block h-3 w-3 translate-x-3.5 rounded-full bg-white transition-transform"></span>
+                  </span>
+                  <span>Close Job</span>
+                </button>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-slate-50/75 transition-colors" data-job-row="job-4">
+              <td class="py-4 px-6">
+                <div class="font-medium text-slate-900">Backend Systems Developer</div>
+                <div class="text-xs text-slate-500 mt-0.5 flex items-center gap-2">
+                  <span>Platform</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">$115,000 – $140,000</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">Ended Nov 30, 2026</span>
+                </div>
+              </td>
+              <td class="py-4 px-6 text-right font-medium text-slate-900 tabular-nums">
+                312
+              </td>
+              <td class="py-4 px-6">
+                <span class="font-medium text-slate-500" data-status-label="job-4">Closed</span>
+              </td>
+              <td class="py-4 px-6 text-right">
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked="false"
+                  aria-label="Toggle status for Backend Systems Developer"
+                  data-job-id="job-4"
+                  data-status="closed"
+                  class="inline-flex items-center gap-2.5 px-3 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                >
+                  <span class="relative inline-flex h-4 w-7 shrink-0 items-center rounded-full bg-slate-300 transition-colors" aria-hidden="true">
+                    <span class="inline-block h-3 w-3 translate-x-0.5 rounded-full bg-white transition-transform"></span>
+                  </span>
+                  <span>Reopen Job</span>
+                </button>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-slate-50/75 transition-colors" data-job-row="job-5">
+              <td class="py-4 px-6">
+                <div class="font-medium text-slate-900">Data Analyst</div>
+                <div class="text-xs text-slate-500 mt-0.5 flex items-center gap-2">
+                  <span>Analytics</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">$85,000 – $105,000</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="tabular-nums">Ended Nov 18, 2026</span>
+                </div>
+              </td>
+              <td class="py-4 px-6 text-right font-medium text-slate-900 tabular-nums">
+                176
+              </td>
+              <td class="py-4 px-6">
+                <span class="font-medium text-slate-500" data-status-label="job-5">Closed</span>
+              </td>
+              <td class="py-4 px-6 text-right">
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked="false"
+                  aria-label="Toggle status for Data Analyst"
+                  data-job-id="job-5"
+                  data-status="closed"
+                  class="inline-flex items-center gap-2.5 px-3 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                >
+                  <span class="relative inline-flex h-4 w-7 shrink-0 items-center rounded-full bg-slate-300 transition-colors" aria-hidden="true">
+                    <span class="inline-block h-3 w-3 translate-x-0.5 rounded-full bg-white transition-transform"></span>
+                  </span>
+                  <span>Reopen Job</span>
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Additional Job Fields (Place inside existing Job Posting form) -->
+  <section aria-labelledby="additional-job-fields-heading" class="bg-white border border-slate-200 rounded-xl p-6 space-y-5">
+    <div>
+      <h2 id="additional-job-fields-heading" class="text-base font-semibold text-slate-900">
+        Compensation &amp; Timeline Details
+      </h2>
+      <p class="text-sm text-slate-500">
+        Specify the target salary band and final submission date for this posting.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Salary Range Field -->
+      <div class="space-y-1.5">
+        <label for="salary-range" class="block text-sm font-medium text-slate-700">
+          Salary Range
+        </label>
+        <div class="relative">
+          <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-sm text-slate-400">
+            $
+          </span>
+          <input
+            type="text"
+            id="salary-range"
+            name="salaryRange"
+            placeholder="90,000 - 120,000 / year"
+            class="block w-full rounded-lg border border-slate-300 bg-white pl-8 pr-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/15 tabular-nums transition-colors"
+          />
+        </div>
+        <p class="text-xs text-slate-500">
+          Enter annual base pay or hourly range (e.g., 90,000 - 120,000).
+        </p>
+      </div>
+
+      <!-- Application Deadline Field -->
+      <div class="space-y-1.5">
+        <label for="application-deadline" class="block text-sm font-medium text-slate-700">
+          Application Deadline
+        </label>
+        <input
+          type="date"
+          id="application-deadline"
+          name="applicationDeadline"
+          class="block w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/15 tabular-nums transition-colors"
+        />
+        <p class="text-xs text-slate-500">
+          Posting automatically closes after this date.
+        </p>
+      </div>
+    </div>
+  </section>
+</div>
       <!-- ==================== RECRUITER SCREEN 2: ATS RESULTS ==================== -->
       <section id="screen-recruiter-ats" class="app-screen space-y-6 max-w-5xl mx-auto hidden">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-slate-200">
